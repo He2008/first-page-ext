@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "first-page-ext",
+  "version": "0.0.1",
+  "description": "极简离线新标签页",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  }
+}

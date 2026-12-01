@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 依赖与构建产物（当前零依赖，预留）
+node_modules/
+dist/
+*.zip
+*.crx
+
+# 日志
+*.log
